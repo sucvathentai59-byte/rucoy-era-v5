@@ -1,0 +1,595 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Rucoy Online | Group Stats</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="header">
+
+    <div class="logo">
+        ⚔️ RUCOY
+        <small>ONLINE</small>
+    </div>
+
+    <div class="header-info">
+        GROUP STATS
+    </div>
+
+</header>
+
+
+<main class="container">
+
+
+    <!-- ERA -->
+
+    <section class="era-section">
+
+        <button class="era-btn active" data-era="era1">
+            ERA 1
+        </button>
+
+        <button class="era-btn" data-era="era2">
+            ERA 2
+        </button>
+
+    </section>
+
+
+    <!-- HERO -->
+
+    <section class="hero">
+
+        <div>
+
+            <p class="small-title">
+                RUCOY ONLINE GROUP
+            </p>
+
+            <h1>
+
+                <span id="eraTitle">
+                    ERA 1
+                </span>
+
+                <br>
+
+                Player Rankings
+
+            </h1>
+
+            <p class="description">
+                Group player statistics and rankings.
+            </p>
+
+        </div>
+
+
+        <div class="member-count">
+
+            <span id="memberCount">
+                0
+            </span>
+
+            <small>
+                MEMBERS
+            </small>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- TOP RANKINGS -->
+
+    <section class="stats-section">
+
+        <div class="section-title">
+
+            <span>
+                TOP RANKINGS
+            </span>
+
+            <small>
+                LVL / MELEE / DISTANCE / MAGIC / DEFENSE
+            </small>
+
+        </div>
+
+
+        <div class="ranking-grid">
+
+
+            <!-- LEVEL -->
+
+            <div class="ranking-card">
+
+                <div class="ranking-header level">
+
+                    <span>⭐</span>
+
+                    <div>
+
+                        <h2>LEVEL</h2>
+
+                        <small>
+                            TOP LEVEL
+                        </small>
+
+                    </div>
+
+                </div>
+
+                <div
+                    id="levelRanking"
+                    class="ranking-list">
+                </div>
+
+            </div>
+
+
+            <!-- MELEE -->
+
+            <div class="ranking-card">
+
+                <div class="ranking-header melee">
+
+                    <span>⚔️</span>
+
+                    <div>
+
+                        <h2>MELEE</h2>
+
+                        <small>
+                            TOP PLAYERS
+                        </small>
+
+                    </div>
+
+                </div>
+
+                <div
+                    id="meleeRanking"
+                    class="ranking-list">
+                </div>
+
+            </div>
+
+
+            <!-- DISTANCE -->
+
+            <div class="ranking-card">
+
+                <div class="ranking-header distance">
+
+                    <span>🏹</span>
+
+                    <div>
+
+                        <h2>DISTANCE</h2>
+
+                        <small>
+                            TOP PLAYERS
+                        </small>
+
+                    </div>
+
+                </div>
+
+                <div
+                    id="distanceRanking"
+                    class="ranking-list">
+                </div>
+
+            </div>
+
+
+            <!-- MAGIC -->
+
+            <div class="ranking-card">
+
+                <div class="ranking-header magic">
+
+                    <span>🔮</span>
+
+                    <div>
+
+                        <h2>MAGIC</h2>
+
+                        <small>
+                            TOP PLAYERS
+                        </small>
+
+                    </div>
+
+                </div>
+
+                <div
+                    id="magicRanking"
+                    class="ranking-list">
+                </div>
+
+            </div>
+
+
+            <!-- DEFENSE -->
+
+            <div class="ranking-card">
+
+                <div class="ranking-header defense">
+
+                    <span>🛡️</span>
+
+                    <div>
+
+                        <h2>DEFENSE</h2>
+
+                        <small>
+                            TOP PLAYERS
+                        </small>
+
+                    </div>
+
+                </div>
+
+                <div
+                    id="defenseRanking"
+                    class="ranking-list">
+                </div>
+
+            </div>
+
+
+        </div>
+
+    </section>
+
+
+
+    <!-- MEMBERS -->
+
+    <section class="players-section">
+
+
+        <div class="section-title">
+
+            <span>
+                ALL MEMBERS
+            </span>
+
+            <small>
+                SEARCH / FILTER / SORT
+            </small>
+
+        </div>
+
+
+        <!-- V4 CONTROLS -->
+
+        <div class="controls">
+
+
+            <!-- SEARCH -->
+
+            <div class="search-box">
+
+                <span>🔎</span>
+
+                <input
+                    type="text"
+                    id="searchInput"
+                    placeholder="Search player...">
+
+            </div>
+
+
+            <!-- CLASS -->
+
+            <select id="classFilter">
+
+                <option value="all">
+                    All Classes
+                </option>
+
+                <option value="Melee">
+                    ⚔️ Melee
+                </option>
+
+                <option value="Distance">
+                    🏹 Distance
+                </option>
+
+                <option value="Magic">
+                    🔮 Magic
+                </option>
+
+            </select>
+
+
+            <!-- SORT -->
+
+            <select id="sortSelect">
+
+                <option value="rank">
+                    🏆 Rank
+                </option>
+
+                <option value="level">
+                    ⭐ Level
+                </option>
+
+                <option value="melee">
+                    ⚔️ Melee
+                </option>
+
+                <option value="distance">
+                    🏹 Distance
+                </option>
+
+                <option value="magic">
+                    🔮 Magic
+                </option>
+
+                <option value="defense">
+                    🛡️ Defense
+                </option>
+
+                <option value="total">
+                    💪 Total Stats
+                </option>
+
+            </select>
+
+
+        </div>
+
+
+        <!-- RESULT COUNT -->
+
+        <div class="result-info">
+
+            Showing
+            <strong id="resultCount">0</strong>
+            players
+
+        </div>
+
+
+        <!-- PLAYER GRID -->
+
+        <div
+            id="playersGrid"
+            class="players-grid">
+        </div>
+
+
+        <!-- NO RESULT -->
+
+        <div
+            id="noResults"
+            class="no-results">
+
+            <div>🔎</div>
+
+            <h3>
+                No player found
+            </h3>
+
+            <p>
+                Try another name or filter.
+            </p>
+
+        </div>
+
+
+    </section>
+
+
+</main>
+
+
+
+<!-- PROFILE MODAL -->
+
+<div
+    id="profileModal"
+    class="modal">
+
+
+    <div class="modal-content">
+
+
+        <button
+            id="closeModal"
+            class="close-btn">
+
+            ×
+
+        </button>
+
+
+        <div class="profile-top">
+
+
+            <div
+                class="avatar"
+                id="profileAvatar">
+
+                ?
+
+            </div>
+
+
+            <div>
+
+                <span class="profile-label">
+                    PLAYER PROFILE
+                </span>
+
+                <h2 id="profileName">
+                    Player
+                </h2>
+
+                <p id="profileEra">
+                    ERA 1
+                </p>
+
+            </div>
+
+
+        </div>
+
+
+        <!-- RANK -->
+
+        <div class="profile-rank">
+
+            <span>
+                🏆 GROUP RANK
+            </span>
+
+            <strong id="profileRank">
+                #1
+            </strong>
+
+        </div>
+
+
+        <!-- LEVEL -->
+
+        <div class="profile-level">
+
+            <span>
+                ⭐ LEVEL
+            </span>
+
+            <strong id="profileLevel">
+                0
+            </strong>
+
+        </div>
+
+
+        <!-- STATS -->
+
+        <div class="profile-stats">
+
+
+            <div class="profile-stat melee">
+
+                <span>⚔️</span>
+
+                <small>MELEE</small>
+
+                <strong id="profileMelee">
+                    0
+                </strong>
+
+            </div>
+
+
+            <div class="profile-stat distance">
+
+                <span>🏹</span>
+
+                <small>DISTANCE</small>
+
+                <strong id="profileDistance">
+                    0
+                </strong>
+
+            </div>
+
+
+            <div class="profile-stat magic">
+
+                <span>🔮</span>
+
+                <small>MAGIC</small>
+
+                <strong id="profileMagic">
+                    0
+                </strong>
+
+            </div>
+
+
+            <div class="profile-stat defense">
+
+                <span>🛡️</span>
+
+                <small>DEFENSE</small>
+
+                <strong id="profileDefense">
+                    0
+                </strong>
+
+            </div>
+
+
+        </div>
+
+
+        <!-- TOTAL -->
+
+        <div class="profile-total">
+
+            <span>
+                TOTAL STATS
+            </span>
+
+            <strong id="profileTotal">
+                0
+            </strong>
+
+        </div>
+
+
+        <!-- LAST UPDATE -->
+
+        <div class="profile-update">
+
+            <span>
+                📅 LAST UPDATE
+            </span>
+
+            <strong id="profileUpdate">
+                --
+            </strong>
+
+        </div>
+
+
+    </div>
+
+</div>
+
+
+
+<footer>
+
+    Rucoy Online Group Stats
+
+    <span>•</span>
+
+    <span id="footerEra">
+        ERA 1
+    </span>
+
+</footer>
+
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
